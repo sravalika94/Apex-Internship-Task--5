@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase</title>
+    <link rel="stylesheet" href="ecommerce.css">
+    <link rel="stylesheet" href="https://static.wixstatic.com/media/8fd77b_15941249fcad4b00bee5db372b37cf5d~mv2.png/v1/fill/w_1000,h_750,al_c,usm_0.66_1.00_0.01/8fd77b_15941249fcad4b00bee5db372b37cf5d~mv2.png">
+</head>
+<body>
+    <header>
+        <h1>ShopEasy</h1>
+        <nav>
+            <ul>
+                <li><a href="#products"><i class="fas fa-store"></i> Products</a></li>
+                <li><a href="#cart"><i class="fas fa-shopping-cart"></i> Cart <span id="cart-count">0</span></a></li>
+                <li><a href="#wishlist"><i class="fas fa-heart"></i> Wishlist <span id="wishlist-count">0</span></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Products Section -->
+        <section id="products">
+            <h2>Our Products</h2>
+            <div class="product-list">
+                <!-- Product Example -->
+                <div class="product-card" data-name="Wireless Headphones" data-price="50">
+                    <img src="https://daganghalal.blob.core.windows.net/42952/Product/wireless-headphones-1708073059541.jpg" alt="Wireless Headphones">
+                    <h3>Wireless Headphones</h3>
+                    <p>High-quality sound, comfortable fit.</p>
+                    <p class="price">$50</p>
+                    <label>Quantity: 
+                        <input type="number" min="1" value="1" class="quantity">
+                    </label>
+                    <div class="product-buttons">
+                        <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                        <button class="add-to-wishlist"><i class="fas fa-heart"></i> Wishlist</button>
+                    </div>
+                    <div class="reviews">
+                        <h4>Reviews</h4>
+                        <p>⭐⭐⭐⭐☆ Excellent sound quality!</p>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Smart Watch" data-price="80">
+                    <img src="https://tse4.mm.bing.net/th/id/OIP.2FiBq4QvBjocpM745fx_GgHaHk?pid=Api&P=0&h=180" alt="Smart Watch">
+                    <h3>Smart Watch</h3>
+                    <p>Track fitness, calls, and notifications.</p>
+                    <p class="price">$80</p>
+                    <label>Quantity: 
+                        <input type="number" min="1" value="1" class="quantity">
+                    </label>
+                    <div class="product-buttons">
+                        <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                        <button class="add-to-wishlist"><i class="fas fa-heart"></i> Wishlist</button>
+                    </div>
+                    <div class="reviews">
+                        <h4>Reviews</h4>
+                        <p>⭐⭐⭐⭐⭐ Very useful for fitness tracking!</p>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Laptop" data-price="600">
+                    <img src="https://cdn.lotuselectronics.com/ItemImages/430531IM.jpg" alt="Laptop">
+                    <h3>Laptop</h3>
+                    <p>Powerful performance for work and gaming.</p>
+                    <p class="price">$600</p>
+                    <label>Quantity: 
+                        <input type="number" min="1" value="1" class="quantity">
+                    </label>
+                    <div class="product-buttons">
+                        <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                        <button class="add-to-wishlist"><i class="fas fa-heart"></i> Wishlist</button>
+                    </div>
+                    <div class="reviews">
+                        <h4>Reviews</h4>
+                        <p>⭐⭐⭐⭐⭐ Excellent laptop for multitasking!</p>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Camera" data-price="350">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.69Ct8afcgoi74_foZUDfvAHaFj?pid=Api&P=0&h=180" alt="Camera">
+                    <h3>Camera</h3>
+                    <p>Capture memories with high clarity.</p>
+                    <p class="price">$350</p>
+                    <label>Quantity: 
+                        <input type="number" min="1" value="1" class="quantity">
+                    </label>
+                    <div class="product-buttons">
+                        <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                        <button class="add-to-wishlist"><i class="fas fa-heart"></i> Wishlist</button>
+                    </div>
+                    <div class="reviews">
+                        <h4>Reviews</h4>
+                        <p>⭐⭐⭐⭐☆ Very good picture quality!</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+<section id="cart">
+    <h2><i class="fas fa-shopping-cart"></i> Shopping Cart</h2>
+    <div id="cart-items" class="cart-list"></div>
+    <p class="total">Total: ₹<span id="total">0</span></p>
+    <button id="cod-btn" class="pay-btn"><i class="fas fa-truck"></i> Cash on Delivery</button>
+</section>
+        <!-- Cart Section -->
+        <section id="cart">
+            <h2><i class="fas fa-shopping-cart"></i> Shopping Cart</h2>
+            <div id="cart-items" class="cart-list"></div>
+            <p class="total">Total: $<span id="total">0</span></p>
+            <button id="pay-now" class="pay-btn"><i class="fas fa-credit-card"></i> Pay Now</button>
+        </section>
+
+        <!-- Wishlist Section -->
+        <section id="wishlist">
+            <h2><i class="fas fa-heart"></i> Wishlist</h2>
+            <div id="wishlist-items" class="wishlist-list"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 ShopEase. All rights reserved.</p>
+    </footer>
+
+    <script src="ecommerce.js"></script>
+</body>
+</html>
